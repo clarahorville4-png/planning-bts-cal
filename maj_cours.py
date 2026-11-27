@@ -48,6 +48,15 @@ def parse(ev):
 
 
 new = json.load(open(sys.argv[1]))
+# Heures de passage personnelles (oraux) : remplacent le créneau de groupe du même jour/titre.
+# passages.json = [{"date": "AAAA-MM-JJ", "titre_contient": "Oral Anglais", "start": "14h20", "end": "15h00", "note": "..."}]
+import os
+if os.path.exists("passages.json"):
+    for p in json.load(open("passages.json")):
+        for c in new["cours"]:
+            if c["date"] == p["date"] and p["titre_contient"].lower() in (c["titre"] + " " + c.get("detail", "")).lower():
+                c["start"], c["end"] = p["start"], p["end"]
+                c["detail"] = ("Mon passage – " + p.get("note", "") + " " + c.get("detail", "")).strip()
 old_events = re.findall(r"BEGIN:VEVENT.*?END:VEVENT\r?\n", open(ICS, newline="").read(), re.S)
 kept, removed = [], []
 for ev in old_events:
