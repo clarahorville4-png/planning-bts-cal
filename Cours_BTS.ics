@@ -31,10 +31,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aa7399f0-fcbb-450f-8cd2-0e15c3d70197@planning-clara
 DTSTAMP:20261127T190000Z
-DTSTART;TZID=Europe/Paris:20261130T140000
-DTEND;TZID=Europe/Paris:20261130T180000
-SUMMARY:📚 BTS blanc – E42 Accueil en situation de sinistre (oral)
-DESCRIPTION:Accompagnement personnalisé
+DTSTART;TZID=Europe/Paris:20261130T151000
+DTEND;TZID=Europe/Paris:20261130T154000
+SUMMARY:📚 ⏰ BTS blanc – E42 Accueil en situation de sinistre (oral)
+DESCRIPTION:Mon passage – E42 oral (créneau du groupe 14h-18h) Accompagnement personnalisé
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:📚 BTS blanc – E42 Accueil en situation de sinistre (oral)
@@ -87,10 +87,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:8992a5fc-8086-4e5f-b404-3ee4e270cd3a@planning-clara
 DTSTAMP:20261127T190000Z
-DTSTART;TZID=Europe/Paris:20261202T130000
-DTEND;TZID=Europe/Paris:20261202T170000
-SUMMARY:📚 BTS blanc – Oral Anglais
-DESCRIPTION:Préparation 20 min + passage 20 min (créneau selon ton passage)
+DTSTART;TZID=Europe/Paris:20261202T140000
+DTEND;TZID=Europe/Paris:20261202T144000
+SUMMARY:📚 ⏰ BTS blanc – Oral Anglais
+DESCRIPTION:Mon passage – oral d'anglais\, préparation comprise (créneau du groupe 13h-17h) Préparation 20 min + passage 20 min (créneau selon ton passage)
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:📚 BTS blanc – Oral Anglais
